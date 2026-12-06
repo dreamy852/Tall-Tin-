@@ -1,0 +1,6 @@
+{
+  "name": "鞘翅誌 — 甲蟲與存在主義哲學刊",
+  "description": "一份以甲蟲自然史為鏡、凝視價值觀、道德、世界觀與沙特存在主義的中文圖文哲學季刊，收錄原創短篇小說與讀者訂閱典藏方案。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

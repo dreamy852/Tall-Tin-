@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", "Noto Serif TC", Georgia, serif;
+  --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-alabaster: #F4F4F0;
+  --color-paper: #FFFFFF;
+  --color-stone-soft: #E9E9E3;
+  --color-hairline: #D6D6CE;
+  --color-ink: #111312;
+  --color-ink-muted: #4A4F4C;
+  --color-ink-subtle: #6B706C;
+  --color-obsidian: #0E1210;
+  --color-obsidian-soft: #161C19;
+  --color-elytra: #164E38;
+  --color-elytra-hover: #103B2A;
+  --color-elytra-light: #E6EFEA;
+  --color-brass: #7C5C2B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-alabaster);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.drop-cap-tc::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.1rem;
+  font-weight: 600;
+  line-height: 1;
+  float: left;
+  margin-right: 0.55rem;
+  margin-top: 0.25rem;
+  color: var(--color-elytra);
+}
+
+.drop-cap-tc-dark::first-letter {
+  font-family: var(--font-serif);
+  font-size: 3.1rem;
+  font-weight: 600;
+  line-height: 1;
+  float: left;
+  margin-right: 0.55rem;
+  margin-top: 0.25rem;
+  color: #8FC3AA;
+}
